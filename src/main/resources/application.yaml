@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: employee-details
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  data:
+   jdbc:
+     dialect: postgresql
+  datasource:
+    url: jdbc:postgresql://localhost:5432/employee_management
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
